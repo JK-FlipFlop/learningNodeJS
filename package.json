@@ -10,7 +10,7 @@
   "author": "Jai Kapur",
   "license": "ISC",
   "dependencies": {
-    "uuid": "^8.0.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "nodemon": "^2.0.4"
